@@ -405,8 +405,8 @@ class ACTPolicyWithAttention:
                 # Outer rectangle (full border)
                 cv2.rectangle(vis, (0, 0), (w-1, h-1), border_color, proprio_border_width)
 
-                # Optional: Add text label showing proprioception attention value
-                text = f"Proprio: {proprio_attention:.3f}"
+                # Optional: Add text label showing state attention value
+                text = f"State: {proprio_attention:.3f}"
                 font = cv2.FONT_HERSHEY_SIMPLEX
                 font_scale = 0.6
                 thickness = 2
